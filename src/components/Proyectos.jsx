@@ -2,6 +2,13 @@ import { Button, Badge, Card } from "react-bootstrap";
 
 const projects = [
     {
+        title: "Sistema de Notas y Estudiantes",
+        description: "Sistema completo de gestión académica para un colegio, con CRUD de estudiantes y calificaciones y un dashboard interactivo. Proyecto grupal donde colaboré en el desarrollo de funcionalidades CRUD y el dashboard de visualización de datos.",
+        technologies: ["Laravel", "Vue.js", "Vite", "PostgreSQL"],
+        github: "https://github.com/erickguerra2/sistema-cc-sagrada-familia-2",
+        demo: null,
+    },
+    {
         title: "Lab 3 - HTML interactivo: historia no lineal",
         description: "Creación de una historia interactiva utilizando únicamente HTML y enlaces para navegar entre rutas.",
         technologies: ["HTML5", "Navegación", "Enlaces relativos"],
