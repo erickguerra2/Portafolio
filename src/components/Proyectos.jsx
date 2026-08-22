@@ -27,7 +27,7 @@ const projects = [
         description: "App para llevar el control de las películas vistas en pareja, con sincronización en tiempo real entre dispositivos vía Firebase: agregar, filtrar, marcar como vista y estadísticas rápidas.",
         technologies: ["React", "Firebase", "Tailwind"],
         github: "https://github.com/erickguerra2/Control-pel-culas",
-        demo: "https://nuestras-peliculas.vercel.app/",
+        demo: null,
     },
     {
         title: "Lab 3 - HTML interactivo: historia no lineal",
