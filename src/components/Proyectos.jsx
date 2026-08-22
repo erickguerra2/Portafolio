@@ -2,20 +2,6 @@ import { Button, Badge, Card } from "react-bootstrap";
 
 const projects = [
     {
-        title: "Lab 1 - El internet antes de la web",
-        description: "Exploración de servicios de red antiguos como Telnet para conocer el funcionamiento del internet antes de la web moderna.",
-        technologies: ["Telnet", "Telehack", "Terminal"],
-        github: "https://23208.dernait.com/lab1/lab1.txt",
-        demo: "https://23208.dernait.com/lab1/",
-    },
-    {
-        title: "Lab 2 - Comandos en servidores remotos",
-        description: "Conexión SSH a un servidor para ejecutar comandos de red, diagnóstico y análisis de tráfico.",
-        technologies: ["SSH", "Linux", "httpie", "curl", "netstat", "dig"],
-        github: "https://23208.dernait.com/lab2/lab2.txt",
-        demo: "https://23208.dernait.com/lab2/",
-    },
-    {
         title: "Lab 3 - HTML interactivo: historia no lineal",
         description: "Creación de una historia interactiva utilizando únicamente HTML y enlaces para navegar entre rutas.",
         technologies: ["HTML5", "Navegación", "Enlaces relativos"],
@@ -34,7 +20,7 @@ const projects = [
         description: "Chat funcional sin librerías usando fetch para comunicarse con una API REST externa.",
         technologies: ["JavaScript", "Fetch API", "DOM", "Eventos"],
         github: "https://github.com/erickguerra2/lab5-js",
-        demo: "https://23208.dernait.com/lab5-js/",
+        demo: null,
     },
     {
         title: "Lab 6 - Juego de memoria en React",
@@ -76,15 +62,17 @@ const projects = [
                         ))}
                     </div>
 
-                    <div className="ratio ratio-16x9 mb-3">
+                    {project.demo && (
+                        <div className="ratio ratio-16x9 mb-3">
                         <iframe
-                        src={project.demo}
-                        title={`Preview de ${project.title}`}
-                        allowFullScreen
-                        loading="lazy"
-                        style={{ border: "1px solid #ccc", borderRadius: "8px" }}
+                            src={project.demo}
+                            title={`Preview de ${project.title}`}
+                            allowFullScreen
+                            loading="lazy"
+                            style={{ border: "1px solid #ccc", borderRadius: "8px" }}
                         />
-                    </div>
+                        </div>
+                    )}
 
                     <div className="mt-auto d-flex gap-2">
                         <Button
@@ -95,14 +83,16 @@ const projects = [
                         >
                         Código
                         </Button>
+                        {project.demo && (
                         <Button
-                        variant="primary"
-                        href={project.demo}
-                        target="_blank"
-                        rel="noopener noreferrer"
+                            variant="primary"
+                            href={project.demo}
+                            target="_blank"
+                            rel="noopener noreferrer"
                         >
-                        Ir al sitio
+                            Ir al sitio
                         </Button>
+                        )}
                     </div>
                     </Card.Body>
                 </Card>
