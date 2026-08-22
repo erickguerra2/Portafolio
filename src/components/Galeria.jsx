@@ -18,7 +18,8 @@ export function Galeria() {
     const [nasaImage, setNasaImage] = useState(null);
 
     useEffect(() => {
-        fetch("https://api.nasa.gov/planetary/apod?api_key=OlhA1FbLG62mXSbt2Nq6PsmFwQq5vz9f2gS9vN0X")
+        const nasaApiKey = import.meta.env.VITE_NASA_API_KEY || "DEMO_KEY";
+        fetch(`https://api.nasa.gov/planetary/apod?api_key=${nasaApiKey}`)
             .then((res) => {
             if (!res.ok) {
                 if (res.status === 429) {
