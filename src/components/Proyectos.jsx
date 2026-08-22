@@ -9,6 +9,27 @@ const projects = [
         demo: null,
     },
     {
+        title: "SocialGraph",
+        description: "Red social modelada como grafo en Neo4j AuraDB, con CRUD de nodos y relaciones, 6 consultas Cypher predefinidas y algoritmos de análisis (influence score, detección de comunidades). Proyecto grupal para el curso de Bases de Datos.",
+        technologies: ["Neo4j", "Node.js", "Express", "React", "TailwindCSS"],
+        github: "https://github.com/erickguerra2/Proyecto2_DB",
+        demo: "https://www.youtube.com/embed/4gMY9j_q3IA",
+    },
+    {
+        title: "SpaceTravel",
+        description: "Simulación de un sistema planetario renderizada completamente con un software renderer propio en CPU, sin usar la GPU: sol, planetas con órbitas y rotación, nave que sigue a la cámara, sistema de warp y skybox cúbico.",
+        technologies: ["Rust", "Computación Gráfica"],
+        github: "https://github.com/erickguerra2/SpaceTravel",
+        demo: "https://www.youtube.com/embed/Q3tDOHBYDII",
+    },
+    {
+        title: "Nuestras Películas",
+        description: "App para llevar el control de las películas vistas en pareja, con sincronización en tiempo real entre dispositivos vía Firebase: agregar, filtrar, marcar como vista y estadísticas rápidas.",
+        technologies: ["React", "Firebase", "Tailwind"],
+        github: "https://github.com/erickguerra2/Control-pel-culas",
+        demo: "https://nuestras-peliculas.vercel.app/",
+    },
+    {
         title: "Lab 3 - HTML interactivo: historia no lineal",
         description: "Creación de una historia interactiva utilizando únicamente HTML y enlaces para navegar entre rutas.",
         technologies: ["HTML5", "Navegación", "Enlaces relativos"],
