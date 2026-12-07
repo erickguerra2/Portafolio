@@ -50,7 +50,7 @@ Este repositorio contiene el código fuente de mi portafolio web personal, dise�
    ```bash
    npm run dev
    ```
-5. Abrir en el navegador la URL que aparece en consola (por defecto `http://localhost:5173`).
+5. Abrir en el navegador la URL que aparece en consola (por defecto `http://localhost:3000`).
 
 ---
 
@@ -62,21 +62,21 @@ Para generar los archivos optimizados para producción:
 npm run build
 ```
 
-Los archivos resultantes estarán en la carpeta `dist`, listos para desplegar.
+Los archivos resultantes estarán en la carpeta `out`, listos para desplegar.
 
 ---
 
 ## Estructura del proyecto
 
 ```
-/public        # Recursos estáticos (imágenes, iconos, etc.)
-/src
-  /components  # Componentes React reutilizables
-  /pages       # Vistas principales
-  App.jsx      # Componente raíz
-  main.jsx     # Entrada principal
-package.json   # Configuración y dependencias
-vite.config.js # Configuración de Vite
+/app                  # Rutas de Next.js (layout, página, estilos globales)
+/components
+  /canvas             # Canvas 3D y escenas (React Three Fiber)
+  /providers          # Smooth scroll (Lenis + GSAP ScrollTrigger)
+  /ui                 # Interfaz editorial
+/lib                  # Contenido, actos y estado de scroll
+/public               # Recursos estáticos
+next.config.ts        # Configuración de Next.js
 ```
 
 ---
@@ -91,7 +91,7 @@ Este proyecto es personal, pero si deseas aportar ideas o mejoras, eres bienveni
 
 * **Erick Guerra**
 * Email: [eagi578@gmail.com](mailto:eagi578@gmail.com)
-* LinkedIn: [linkedin.com/in/](https://linkedin.com/in/erick-guerra-951797239)erick-guerra-951797239
+* LinkedIn: [linkedin.com/in/erick-guerra-951797239](https://linkedin.com/in/erick-guerra-951797239)
 * GitHub: [github.com/erickguerra2](https://github.com/erickguerra2)
 
 ---
