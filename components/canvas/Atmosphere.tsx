@@ -38,7 +38,10 @@ export default function Atmosphere() {
       fog.density = s.fogDensity;
     }
     (scene.background as THREE.Color | null)?.copy(s.bg);
-    if (sun.current) sun.current.intensity = s.sun;
+    if (sun.current) {
+      sun.current.intensity = s.sun;
+      sun.current.color.copy(s.sunColor);
+    }
     if (hemi.current) {
       hemi.current.color.copy(s.bg).lerp(WHITE, 0.3);
       hemi.current.intensity = 0.35 + s.sun * 0.1;

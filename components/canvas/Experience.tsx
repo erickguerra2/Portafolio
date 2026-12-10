@@ -12,6 +12,9 @@ import MountainScene from "./scenes/MountainScene";
 import Clouds from "./scenes/Clouds";
 import Starfield from "./scenes/Starfield";
 import GlobeScene from "./scenes/GlobeScene";
+import WarpTunnel from "./scenes/WarpTunnel";
+import OceanScene from "./scenes/OceanScene";
+import ForestScene from "./scenes/ForestScene";
 
 /** Muestra su contenido solo mientras el progreso está dentro de [from, to]. */
 function Stage({ from, to, children }: { from: number; to: number; children: ReactNode }) {
@@ -57,6 +60,15 @@ export default function Experience() {
         </Stage>
 
         <GlobeScene samples={lowPower ? 28000 : 45000} />
+        <WarpTunnel count={lowPower ? 500 : 900} />
+
+        <Stage from={0.53} to={0.88}>
+          <OceanScene segments={lowPower ? 150 : 256} />
+        </Stage>
+
+        <Stage from={0.84} to={1}>
+          <ForestScene trees={lowPower ? 260 : 520} sparkles={lowPower ? 140 : 280} />
+        </Stage>
 
         {!lowPower && <Effects />}
       </Canvas>
