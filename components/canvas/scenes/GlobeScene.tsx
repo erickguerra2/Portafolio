@@ -173,7 +173,7 @@ export default function GlobeScene({ samples = 45000 }: Props) {
 
   useFrame(({ clock, gl }, delta) => {
     const p = scrollStore.progress;
-    const opacity = band(p, 0.255, 0.295) * (1 - band(p, 0.55, 0.6));
+    const opacity = band(p, 0.255, 0.295) * (1 - band(p, 0.515, 0.535));
     if (group.current) group.current.visible = opacity > 0.001;
     if (opacity <= 0.001) return;
 

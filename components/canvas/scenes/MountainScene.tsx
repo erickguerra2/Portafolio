@@ -7,6 +7,7 @@ import { frameSample } from "@/lib/keyframes";
 import { SUN_POSITION } from "../Atmosphere";
 import { createCloudMaterial, mulberry32 } from "../shaders/clouds";
 import { terrainHeight, VOLCANOES } from "./terrain";
+import Glow from "./Glow";
 
 const SIZE = 1000;
 const CENTER_Z = -220;
@@ -47,51 +48,9 @@ export default function MountainScene({ segments = 256 }: Props) {
       <mesh geometry={geometry} position={[0, 0, CENTER_Z]}>
         <meshStandardMaterial vertexColors roughness={0.92} metalness={0.05} />
       </mesh>
-      <SunGlow />
+      <Glow position={SUN_POSITION} scale={900} color="#ffb45c" intensity={() => frameSample.glow} />
       <Fumarole />
     </group>
-  );
-}
-
-/** Resplandor dorado del sol bajo el horizonte (billboard aditivo). */
-function SunGlow() {
-  const mesh = useRef<THREE.Mesh>(null);
-  const material = useMemo(
-    () =>
-      new THREE.ShaderMaterial({
-        uniforms: { uGlow: { value: 1 }, uColor: { value: new THREE.Color("#ffb45c") } },
-        vertexShader: /* glsl */ `
-          varying vec2 vUv;
-          void main() { vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }
-        `,
-        fragmentShader: /* glsl */ `
-          uniform float uGlow;
-          uniform vec3 uColor;
-          varying vec2 vUv;
-          void main() {
-            float d = length(vUv - 0.5) * 2.0;
-            float a = pow(max(0.0, 1.0 - d), 2.6) * uGlow;
-            float core = pow(max(0.0, 1.0 - d * 4.0), 3.0) * uGlow;
-            gl_FragColor = vec4(uColor * (a * 0.9 + core * 2.5), 1.0);
-          }
-        `,
-        transparent: true,
-        depthWrite: false,
-        blending: THREE.AdditiveBlending,
-        fog: false,
-      }),
-    [],
-  );
-
-  useFrame(({ camera }) => {
-    material.uniforms.uGlow.value = frameSample.glow;
-    mesh.current?.quaternion.copy(camera.quaternion);
-  });
-
-  return (
-    <mesh ref={mesh} position={SUN_POSITION} scale={900} material={material} renderOrder={-1}>
-      <planeGeometry />
-    </mesh>
   );
 }
 
