@@ -116,7 +116,7 @@ export const skills: Record<string, string[]> = {
 };
 
 export const about = [
-  "Nací en Chiquimula y desde los cinco años vivo en Ciudad de Guatemala, donde descubrí mi interés por la tecnología. Me apasiona entender cómo funcionan las cosas, sobre todo en el mundo digital, y disfruto aprender lenguajes y herramientas para resolver problemas de forma eficiente y creativa.",
+  "Tengo 22 años. Nací en Chiquimula y desde los cinco años vivo en Ciudad de Guatemala, donde descubrí mi interés por la tecnología. Me apasiona entender cómo funcionan las cosas, sobre todo en el mundo digital, y disfruto aprender lenguajes y herramientas para resolver problemas de forma eficiente y creativa.",
   "Más allá de lo académico, me apasiona el espacio y sus misterios. Mi meta es conectar la computación con la exploración del universo.",
   "También disfruto el ciclismo, la naturaleza, el fútbol, las series y películas, y mantenerme al tanto de la actualidad.",
 ];
