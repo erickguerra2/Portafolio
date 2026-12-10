@@ -115,13 +115,6 @@ export const archiveProjects: Project[] = [
     technologies: ["React", "Firebase", "Tailwind"],
     github: "https://github.com/erickguerra2/Control-pel-culas",
   },
-  {
-    title: "PureSpace",
-    description: "App Android con Firestore y modo oscuro.",
-    technologies: ["Kotlin", "Android", "Firestore"],
-    github: "https://github.com/erickguerra2/PureSpace",
-    video: "https://youtube.com/shorts/yWy8GPZlQJk",
-  },
 ];
 
 /** Primeros laboratorios de desarrollo web. */
@@ -192,15 +185,19 @@ export const about = [
   "También disfruto el ciclismo, la naturaleza, el fútbol, las series y películas, y mantenerme al tanto de la actualidad.",
 ];
 
-/** Ciudades para los arcos del globo (lat, lng). */
+/**
+ * Globo del acto 2: cada punto es tierra firme (los puntos dibujan los
+ * continentes) y cada arco une Ciudad de Guatemala con un lugar clave de la
+ * exploración espacial.
+ */
 export const cities = {
   origin: { name: "Ciudad de Guatemala", lat: 14.6349, lng: -90.5069 },
   targets: [
-    { name: "Houston", lat: 29.7604, lng: -95.3698 },
-    { name: "Washington D.C.", lat: 38.9072, lng: -77.0369 },
-    { name: "Cabo Cañaveral", lat: 28.3922, lng: -80.6077 },
-    { name: "Madrid", lat: 40.4168, lng: -3.7038 },
-    { name: "Tokio", lat: 35.6762, lng: 139.6503 },
-    { name: "São Paulo", lat: -23.5505, lng: -46.6333 },
+    { name: "Houston", lat: 29.7604, lng: -95.3698, reason: "Control de misión de la NASA" },
+    { name: "Cabo Cañaveral", lat: 28.3922, lng: -80.6077, reason: "Lanzamientos a la Luna y Marte" },
+    { name: "Washington D.C.", lat: 38.9072, lng: -77.0369, reason: "Sede de la NASA" },
+    { name: "Kourou", lat: 5.236, lng: -52.769, reason: "Puerto espacial europeo" },
+    { name: "Madrid", lat: 40.4168, lng: -3.7038, reason: "Antena de la Red de Espacio Profundo" },
+    { name: "Tokio", lat: 35.6762, lng: 139.6503, reason: "Agencia espacial japonesa (JAXA)" },
   ],
 };
