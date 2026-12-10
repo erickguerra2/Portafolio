@@ -2,7 +2,6 @@ import SmoothScroll from "@/components/providers/SmoothScroll";
 import ClientExperience from "@/components/ClientExperience";
 import Navbar from "@/components/ui/Navbar";
 import ScrollProgress from "@/components/ui/ScrollProgress";
-import ApodPanel from "@/components/ui/ApodPanel";
 import WarpFlash from "@/components/ui/WarpFlash";
 import LaunchAct from "@/components/sections/LaunchAct";
 import OrbitAct from "@/components/sections/OrbitAct";
@@ -33,7 +32,6 @@ export default function Home() {
         })}
       </main>
 
-      <ApodPanel />
       <ScrollProgress />
     </SmoothScroll>
   );

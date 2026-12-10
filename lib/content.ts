@@ -103,6 +103,12 @@ export const archiveProjects: Project[] = [
     github: "https://github.com/erickguerra2/Proyecto2-IA",
   },
   {
+    title: "Sistema solar procedural",
+    description: "Sol, planetas rocosos, helados y un gigante gaseoso con anillos generados solo con shaders por color.",
+    technologies: ["Rust", "raylib", "Shaders"],
+    github: "https://github.com/erickguerra2/Proyecto_3_graficas",
+  },
+  {
     title: "Sistema de Notas",
     description: "Gestión académica para un colegio: CRUD de estudiantes y notas con dashboard. Proyecto grupal.",
     technologies: ["Laravel", "Vue.js", "PostgreSQL"],
@@ -201,3 +207,12 @@ export const cities = {
     { name: "Tokio", lat: 35.6762, lng: 139.6503, reason: "Agencia espacial japonesa (JAXA)" },
   ],
 };
+
+/** Bitácora espacial: fotos propias de visitas a museos y centros espaciales. */
+export const spacePhotos = [
+  { src: "/img/bitacora/trajenasa.webp", caption: "Traje espacial", width: 675, height: 900 },
+  { src: "/img/bitacora/jamesweb.webp", caption: "Telescopio James Webb", width: 675, height: 900 },
+  { src: "/img/bitacora/nasa.webp", caption: "Goddard Space Flight Center", width: 675, height: 900 },
+  { src: "/img/bitacora/iss.webp", caption: "Estación Espacial Internacional", width: 900, height: 675 },
+  { src: "/img/bitacora/transbordador.webp", caption: "Transbordador Enterprise", width: 900, height: 675 },
+];
