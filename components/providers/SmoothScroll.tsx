@@ -4,7 +4,7 @@ import { useEffect, type ReactNode } from "react";
 import Lenis from "lenis";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { scrollStore, setProgress } from "@/lib/scrollStore";
+import { measureActs, scrollStore, setProgress } from "@/lib/scrollStore";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -58,7 +58,15 @@ export default function SmoothScroll({ children, trackSelector }: Props) {
       start: "top top",
       end: "bottom bottom",
       onUpdate: (self) => setProgress(self.progress),
+      // Las secciones pueden crecer con su contenido (p. ej. en móvil):
+      // se vuelven a medir en cada refresh (resize, fuentes cargadas…).
+      onRefresh: (self) => {
+        measureActs();
+        setProgress(self.progress);
+      },
     });
+    measureActs();
+    setProgress(trigger.progress);
 
     return () => {
       trigger.kill();

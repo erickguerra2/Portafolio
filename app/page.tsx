@@ -1,6 +1,7 @@
 import SmoothScroll from "@/components/providers/SmoothScroll";
 import ClientExperience from "@/components/ClientExperience";
-import ProgressDebug from "@/components/ui/ProgressDebug";
+import Navbar from "@/components/ui/Navbar";
+import ScrollProgress from "@/components/ui/ScrollProgress";
 import ApodPanel from "@/components/ui/ApodPanel";
 import WarpFlash from "@/components/ui/WarpFlash";
 import LaunchAct from "@/components/sections/LaunchAct";
@@ -23,6 +24,7 @@ export default function Home() {
     <SmoothScroll trackSelector="#journey">
       <ClientExperience />
       <WarpFlash />
+      <Navbar />
 
       <main id="journey" className="relative">
         {ACTS.map((act) => {
@@ -32,7 +34,7 @@ export default function Home() {
       </main>
 
       <ApodPanel />
-      <ProgressDebug />
+      <ScrollProgress />
     </SmoothScroll>
   );
 }
