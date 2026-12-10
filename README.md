@@ -34,7 +34,7 @@ Todo el contenido es HTML real (legible y accesible sin WebGL); las escenas 3D s
 
 ## Variables de entorno
 
-Copia `.env.example` a `.env.local` y pon tu llave de [api.nasa.gov](https://api.nasa.gov/) en `NEXT_PUBLIC_NASA_API_KEY` (sin ella se usa `DEMO_KEY`, con límite de peticiones). En Netlify se configura en *Site configuration → Environment variables*.
+Copia `.env.example` a `.env.local` y pon tu llave de [api.nasa.gov](https://api.nasa.gov/) en `NEXT_PUBLIC_NASA_API_KEY` (sin ella se usa `DEMO_KEY`, con límite de peticiones). En Netlify se configura en *Site configuration → Environment variables*. Como es una variable `NEXT_PUBLIC_`, se incrusta al compilar: después de agregarla o cambiarla hay que volver a desplegar (*Deploys → Trigger deploy*).
 
 ---
 
