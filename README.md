@@ -24,6 +24,7 @@ Todo el contenido es HTML real (legible y accesible sin WebGL); las escenas 3D s
 
 * Cámara que recorre una curva de keyframes ligada al scroll, con transiciones de niebla, warp y destellos.
 * Navbar con anclas a cada acto e indicador circular de progreso.
+* Bitácora espacial: la imagen astronómica del día de la NASA junto a mis fotos de museos y centros espaciales.
 * Títulos con reveal por máscara y letter-spacing que se expande con el scroll.
 * Rendimiento adaptativo (DPR dinámico y menos efectos en equipos lentos).
 * Respeta `prefers-reduced-motion` y tiene un fondo de respaldo sin WebGL.
