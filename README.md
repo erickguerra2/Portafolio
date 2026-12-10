@@ -1,10 +1,14 @@
 # Portafolio de Erick Guerra
 
+**🚀 Visítalo en vivo: [erick-guerra.netlify.app](https://erick-guerra.netlify.app)**
+
+![Erick Guerra — Un viaje por el código y el espacio](https://erick-guerra.netlify.app/opengraph-image)
+
 ---
 
 ## Descripción
 
-Mi portafolio personal como un viaje en 3D guiado por el scroll: despega desde los volcanes de Guatemala, atraviesa las nubes, orbita la Tierra (con la imagen astronómica del día de la NASA), salta por un warp y llega a dos exoplanetas ficticios: un mundo océano y un nuevo hogar con dos soles. En el camino aparecen mi trayectoria, mi stack, mis proyectos y mi contacto.
+Mi portafolio personal como un viaje en 3D guiado por el scroll: despega desde los volcanes de Guatemala, atraviesa las nubes, orbita la Tierra, salta por un warp y llega a dos exoplanetas ficticios: un mundo océano y un nuevo hogar bajo un cielo de nebulosas. En el camino aparecen mi trayectoria, mi stack, mis proyectos, una bitácora espacial con la imagen del día de la NASA y mi contacto.
 
 Todo el contenido es HTML real (legible y accesible sin WebGL); las escenas 3D son procedurales, sin modelos externos.
 
@@ -103,5 +107,6 @@ Este proyecto es personal, pero si deseas aportar ideas o mejoras, eres bienveni
 * Email: [eagi578@gmail.com](mailto:eagi578@gmail.com)
 * LinkedIn: [linkedin.com/in/erick-guerra-951797239](https://linkedin.com/in/erick-guerra-951797239)
 * GitHub: [github.com/erickguerra2](https://github.com/erickguerra2)
+* Portafolio: [erick-guerra.netlify.app](https://erick-guerra.netlify.app)
 
 ---
