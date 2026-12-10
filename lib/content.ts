@@ -19,41 +19,112 @@ export type Project = {
   github: string;
   demo?: string;
   video?: string;
+  /** Proyecto en equipo (se indica en la tarjeta). */
+  team?: boolean;
 };
 
+/** Cuarto año (2026): los proyectos más recientes y completos. */
 export const featuredProjects: Project[] = [
+  {
+    title: "Satellite Ops Assistant",
+    description:
+      "Chatbot de consola que usa a Claude como cerebro y habla MCP con varios servidores. El cliente JSON-RPC 2.0 está hecho a mano (stdio y Streamable HTTP). Incluye mi propio servidor sat-track-mcp: pases visibles de satélites, riesgo de conjunción y parámetros orbitales con TLEs en vivo y SGP4.",
+    technologies: ["Python", "MCP", "Claude API", "Skyfield"],
+    github: "https://github.com/erickguerra2/Proyecto-1-Redes",
+  },
+  {
+    title: "Tracker de órbitas",
+    description:
+      "Backend de un dashboard de telemetría orbital: propaga órbitas con SGP4, cachea los TLE de CelesTrak 24 h con respaldo local y expone una API tipada y probada.",
+    technologies: ["FastAPI", "Skyfield", "Pydantic", "pytest"],
+    github: "https://github.com/erickguerra2/tracker-orbitas",
+  },
+  {
+    title: "Inventario Sagrada Familia",
+    description:
+      "Sistema de inventario de uniformes y bolsas de útiles para un colegio real, usado por dirección y docentes: API en Node con validación Zod y OpenAPI, frontend en React y PostgreSQL.",
+    technologies: ["TypeScript", "React", "Node.js", "PostgreSQL"],
+    github: "https://github.com/erickguerra2/inventarioSF2",
+  },
+  {
+    title: "Monstruos con GANs",
+    description:
+      "DCGAN que genera monstruos de mazmorra en pixel art a partir de sprites de Dungeon Crawl, con experimentos de hinge loss y normalización espectral. Proyecto de Deep Learning en equipo.",
+    technologies: ["PyTorch", "Deep Learning", "Jupyter"],
+    github: "https://github.com/erickguerra2/Proyecto2_Deep",
+    team: true,
+  },
+  {
+    title: "Fuerza bruta DES con MPI",
+    description:
+      "Búsqueda paralela de la llave de un mensaje cifrado con DES: versión secuencial contra MPI, comparando el reparto por bloques y el cíclico entre procesos.",
+    technologies: ["C", "MPI", "OpenSSL"],
+    github: "https://github.com/erickguerra2/Proyecto2_Paralela",
+  },
+];
+
+/** Tercer año y antes: proyectos que siguen valiendo la pena. */
+export const archiveProjects: Project[] = [
   {
     title: "SpaceTravel",
     description:
-      "Sistema planetario renderizado con un software renderer propio en CPU, sin GPU: sol, planetas con órbitas y rotación, nave que sigue a la cámara, warp y skybox cúbico.",
-    technologies: ["Rust", "Computación gráfica"],
+      "Sistema planetario con un software renderer propio en CPU: planetas con órbitas, nave, warp y skybox.",
+    technologies: ["Rust", "Gráficas"],
     github: "https://github.com/erickguerra2/SpaceTravel",
     video: "https://www.youtube.com/watch?v=Q3tDOHBYDII",
   },
   {
     title: "SocialGraph",
     description:
-      "Red social modelada como grafo en Neo4j AuraDB: CRUD de nodos y relaciones, consultas Cypher y algoritmos de análisis (influence score, detección de comunidades).",
-    technologies: ["Neo4j", "Node.js", "Express", "React", "Tailwind"],
+      "Red social modelada como grafo en Neo4j con consultas Cypher, influence score y detección de comunidades.",
+    technologies: ["Neo4j", "Express", "React"],
     github: "https://github.com/erickguerra2/Proyecto2_DB",
     video: "https://www.youtube.com/watch?v=4gMY9j_q3IA",
   },
   {
-    title: "Sistema de Notas y Estudiantes",
+    title: "Raytracer",
+    description: "Raytracer con materiales, texturas, skybox y varias luces, paralelizado con rayon.",
+    technologies: ["Rust", "raylib", "rayon"],
+    github: "https://github.com/erickguerra2/Proyecto-2_Raytracing",
+  },
+  {
+    title: "Generador de parsers",
     description:
-      "Gestión académica para un colegio con CRUD de estudiantes y calificaciones y un dashboard interactivo. Proyecto grupal: CRUD y visualización de datos.",
-    technologies: ["Laravel", "Vue.js", "Vite", "PostgreSQL"],
+      "Genera analizadores sintácticos LL(1), SLR(1) y LALR a partir de archivos .yal y .yapar, con interfaz gráfica.",
+    technologies: ["Python", "Compiladores"],
+    github: "https://github.com/erickguerra2/Proyecto-fase-2-compis",
+    team: true,
+  },
+  {
+    title: "Laberintos e IA",
+    description:
+      "Genera laberintos con Kruskal y Prim y los resuelve con BFS, DFS, UCS y A*, con visualización animada.",
+    technologies: ["Python", "Búsqueda"],
+    github: "https://github.com/erickguerra2/Proyecto2-IA",
+  },
+  {
+    title: "Sistema de Notas",
+    description: "Gestión académica para un colegio: CRUD de estudiantes y notas con dashboard. Proyecto grupal.",
+    technologies: ["Laravel", "Vue.js", "PostgreSQL"],
     github: "https://github.com/erickguerra2/sistema-cc-sagrada-familia-2",
+    team: true,
   },
   {
     title: "Nuestras Películas",
-    description:
-      "App para llevar el control de películas vistas en pareja, con sincronización en tiempo real entre dispositivos vía Firebase, filtros y estadísticas.",
+    description: "Control de películas vistas en pareja, sincronizado en tiempo real entre dispositivos.",
     technologies: ["React", "Firebase", "Tailwind"],
     github: "https://github.com/erickguerra2/Control-pel-culas",
   },
+  {
+    title: "PureSpace",
+    description: "App Android con Firestore y modo oscuro.",
+    technologies: ["Kotlin", "Android", "Firestore"],
+    github: "https://github.com/erickguerra2/PureSpace",
+    video: "https://youtube.com/shorts/yWy8GPZlQJk",
+  },
 ];
 
+/** Primeros laboratorios de desarrollo web. */
 export const otherProjects: Project[] = [
   {
     title: "Calculadora con React",
@@ -109,10 +180,10 @@ export const education = [
 ];
 
 export const skills: Record<string, string[]> = {
-  Frontend: ["JavaScript", "React", "Vue.js", "HTML", "CSS", "Tailwind"],
-  Backend: ["Node.js", "Express", "Laravel", "Python", "Java", "Rust"],
-  Datos: ["PostgreSQL", "Neo4j", "Firebase"],
-  Herramientas: ["Git", "Docker", "Vite"],
+  Frontend: ["JavaScript", "TypeScript", "React", "Vue.js", "HTML", "CSS", "Tailwind"],
+  Backend: ["Node.js", "Express", "FastAPI", "Laravel", "Python", "Rust", "C"],
+  "Datos e IA": ["PostgreSQL", "Neo4j", "Firebase", "PyTorch"],
+  Herramientas: ["Git", "Docker", "Vite", "MCP", "MPI"],
 };
 
 export const about = [

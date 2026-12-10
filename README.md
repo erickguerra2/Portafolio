@@ -4,27 +4,36 @@
 
 ## Descripción
 
-Este repositorio contiene el código fuente de mi portafolio web personal, diseñado para mostrar mis proyectos, habilidades y experiencia en desarrollo web y programación. El portafolio está desarrollado con tecnologías modernas y está pensado para ser profesional, responsivo y fácil de navegar.
+Mi portafolio personal como un viaje en 3D guiado por el scroll: despega desde los volcanes de Guatemala, atraviesa las nubes, orbita la Tierra (con la imagen astronómica del día de la NASA), salta por un warp y llega a dos exoplanetas ficticios: un mundo océano y un nuevo hogar con dos soles. En el camino aparecen mi trayectoria, mi stack, mis proyectos y mi contacto.
+
+Todo el contenido es HTML real (legible y accesible sin WebGL); las escenas 3D son procedurales, sin modelos externos.
 
 ---
 
 ## Tecnologías usadas
 
-* **React** - Biblioteca principal para la construcción de la interfaz.
-* **CSS y Boostrap**- Estilos personalizados para el diseño visual.
-* **JavaScript** - Lógica y funcionalidad dinámica.
-* **Vite** - Herramienta de bundling y desarrollo rápido.
+* **Next.js (App Router) + TypeScript**, exportado como sitio estático.
+* **Tailwind CSS** para la interfaz editorial.
+* **three.js + React Three Fiber + drei** y **postprocessing** para las escenas y shaders GLSL.
+* **GSAP + ScrollTrigger** y **Lenis** para el scroll suave y las animaciones sincronizadas.
+* **API APOD de la NASA** para la imagen del día.
 
 ---
 
 ## Características principales
 
-* Navegación fluida y responsiva.
-* Secciones para presentación personal, proyectos, habilidades y contacto.
-* Diseño limpio, moderno y accesible.
-* Optimizado para dispositivos móviles y escritorio.
-* Formularios de contacto funcionales.
-* Integración con redes sociales y enlaces externos.
+* Cámara que recorre una curva de keyframes ligada al scroll, con transiciones de niebla, warp y destellos.
+* Navbar con anclas a cada acto e indicador circular de progreso.
+* Títulos con reveal por máscara y letter-spacing que se expande con el scroll.
+* Rendimiento adaptativo (DPR dinámico y menos efectos en equipos lentos).
+* Respeta `prefers-reduced-motion` y tiene un fondo de respaldo sin WebGL.
+* Metadatos, imagen Open Graph y favicon propios.
+
+---
+
+## Variables de entorno
+
+Copia `.env.example` a `.env.local` y pon tu llave de [api.nasa.gov](https://api.nasa.gov/) en `NEXT_PUBLIC_NASA_API_KEY` (sin ella se usa `DEMO_KEY`, con límite de peticiones). En Netlify se configura en *Site configuration → Environment variables*.
 
 ---
 

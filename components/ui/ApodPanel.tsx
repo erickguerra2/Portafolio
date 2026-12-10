@@ -55,7 +55,7 @@ export default function ApodPanel() {
     <aside
       ref={ref}
       aria-label="Imagen astronómica del día de la NASA"
-      className="fixed right-6 bottom-24 z-40 w-64 border border-white/15 bg-black/40 p-3 opacity-0 backdrop-blur-md md:right-10 md:w-72"
+      className="fixed right-10 bottom-28 z-30 hidden w-72 border border-white/15 bg-black/40 p-3 opacity-0 backdrop-blur-md md:block"
     >
       <p className="mb-2 flex items-center justify-between text-[10px] tracking-[0.3em] text-white/60 uppercase">
         <span>◇ NASA · Imagen del día</span>
