@@ -43,7 +43,7 @@ const F = (x: number, y: number, z: number): V3 => [FOREST_ORIGIN.x + x, y, FORE
 const GOLD = "#ffb25e";
 const SPACE = { fog: "#000000", fogDensity: 0.0002, bg: "#010208", sun: 0.6, sunColor: GOLD, glow: 0, stars: 1 };
 const STORM = { fog: "#4f4c64", fogDensity: 0.0028, bg: "#5a576f", sun: 1.1, sunColor: "#c3c9ff", glow: 0, stars: 0 };
-const FOREST = { fog: "#5a6a43", fogDensity: 0.0042, bg: "#a3a46c", sun: 2.3, sunColor: "#ffcf8a", glow: 0, stars: 0 };
+const NIGHT = { fog: "#0c0a1a", fogDensity: 0.0024, bg: "#03030a", sun: 0.35, sunColor: "#ffb07a", glow: 0, stars: 1 };
 
 export const STOPS: Stop[] = [
   // ── Acto 1 · Despegue ──────────────────────────────────────────────
@@ -75,15 +75,15 @@ export const STOPS: Stop[] = [
   { p: 0.59, pos: O(-45, 32, 320), target: O(0, 12, 140), ...STORM },
   { p: 0.7, pos: O(55, 22, -20), target: O(0, 12, -150), ...STORM },
   { p: 0.81, pos: O(-35, 40, -280), target: O(0, 16, -460), ...STORM, fog: "#5d5a73", bg: "#67647d" },
-  // Fundido: la tormenta se vuelve niebla luminosa…
-  { p: 0.845, pos: O(-10, 70, -400), target: O(0, 90, -760), fog: "#d8d3e2", fogDensity: 0.03, bg: "#d8d3e2", sun: 1.2, sunColor: "#fff0d6", glow: 0, stars: 0 },
+  // Fundido: la tormenta se vuelve niebla violeta…
+  { p: 0.845, pos: O(-10, 70, -400), target: O(0, 90, -760), fog: "#4a4563", fogDensity: 0.03, bg: "#4a4563", sun: 0.8, sunColor: "#d8ccff", glow: 0, stars: 0 },
 
   // ── Acto 4 · Nuevo hogar ───────────────────────────────────────────
-  // …y se abre sobre el bosque iluminado por dos soles.
-  { p: 0.87, pos: F(0, 120, 380), target: F(0, 60, -200), fog: "#e7dcb6", fogDensity: 0.028, bg: "#e7dcb6", sun: 2.0, sunColor: "#ffd59a", glow: 0, stars: 0 },
-  { p: 0.9, pos: F(0, 70, 260), target: F(0, 28, -200), ...FOREST, fog: "#6c7a4c", fogDensity: 0.0038 },
-  { p: 0.95, pos: F(15, 16, 60), target: F(0, 18, -200), ...FOREST },
-  { p: 1.0, pos: F(0, 11, -110), target: F(-40, 34, -600), ...FOREST, fog: "#647044", bg: "#b1a96f" },
+  // …que se disipa sobre un planeta nocturno bajo un cielo de nebulosas.
+  { p: 0.87, pos: F(0, 130, 380), target: F(0, 110, -300), fog: "#1c1630", fogDensity: 0.012, bg: "#100c1e", sun: 0.4, sunColor: "#ffb07a", glow: 0, stars: 0.4 },
+  { p: 0.9, pos: F(0, 70, 250), target: F(0, 60, -400), ...NIGHT },
+  { p: 0.95, pos: F(12, 26, 60), target: F(0, 40, -400), ...NIGHT },
+  { p: 1.0, pos: F(0, 16, -90), target: F(-40, 170, -700), ...NIGHT },
 ];
 
 /** Curvas de cámara: cada parada es un punto de control (segmento k = paradas k → k+1). */

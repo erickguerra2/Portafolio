@@ -14,7 +14,7 @@ import Starfield from "./scenes/Starfield";
 import GlobeScene from "./scenes/GlobeScene";
 import WarpTunnel from "./scenes/WarpTunnel";
 import OceanScene from "./scenes/OceanScene";
-import ForestScene from "./scenes/ForestScene";
+import HomeworldScene from "./scenes/HomeworldScene";
 
 /** Muestra su contenido solo mientras el progreso está dentro de [from, to]. */
 function Stage({ from, to, children }: { from: number; to: number; children: ReactNode }) {
@@ -67,7 +67,7 @@ export default function Experience() {
         </Stage>
 
         <Stage from={0.84} to={1}>
-          <ForestScene trees={lowPower ? 260 : 520} sparkles={lowPower ? 140 : 280} />
+          <HomeworldScene plants={lowPower ? 220 : 420} sparkles={lowPower ? 120 : 260} lowPower={lowPower} />
         </Stage>
 
         {!lowPower && <Effects />}
