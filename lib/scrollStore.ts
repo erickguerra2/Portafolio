@@ -15,14 +15,18 @@ export const scrollStore = {
   velocity: 0,
 };
 
-/** Fracciones [inicio, fin] del progreso global para cada acto, según su altura. */
+/**
+ * Fracciones [inicio, fin] del progreso global para cada acto.
+ * El recorrido scrolleable es la altura total menos una pantalla (100vh), así
+ * que un acto "empieza" cuando el borde superior de su sección llega arriba.
+ */
 export const actRanges: [number, number][] = (() => {
-  const total = ACTS.reduce((sum, a) => sum + a.height, 0);
+  const scrollable = ACTS.reduce((sum, a) => sum + a.height, 0) - 100;
   let acc = 0;
   return ACTS.map((a) => {
-    const start = acc / total;
+    const start = acc / scrollable;
     acc += a.height;
-    return [start, acc / total];
+    return [start, Math.min(1, acc / scrollable)];
   });
 })();
 
